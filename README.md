@@ -1,16 +1,9 @@
-# dot_flutter
+# Money Expense
 
-A new Flutter project.
+Sebuah project project sederhana money expense tracker yang dibuat dengan flutter menggunakan state management bloc dan sqflite sebagai penyimpanan localnya.
 
-## Getting Started
+## Demo Application
 
-This project is a starting point for a Flutter application.
+Untuk demo aplikasinya anda bisa mengambil filenya terdapat di folder demo untuk mencobanya.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Terima Kasih...

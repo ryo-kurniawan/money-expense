@@ -17,3 +17,11 @@ String getLabel(DateTime date) {
   if (dateStr == yesterdayStr) return 'Kemarin';
   return DateFormat('d MMMM yyyy', 'id_ID').format(date);
 }
+
+String splitTitle(String title) {
+  final words = title.split(' ');
+  if (words.length > 1) {
+    return '${words.first}\n${words.sublist(1).join(' ')}';
+  }
+  return title;
+}

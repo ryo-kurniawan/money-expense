@@ -67,13 +67,14 @@ class TotalExpense extends StatelessWidget {
             width: 98,
             height: 36,
             child: Text(
-              title,
+              splitTitle(title),
               style: GoogleFonts.sourceSans3(
                 fontSize: 14,
                 fontWeight: FontWeight.w600,
                 color: AppColors.txtIWhite,
                 letterSpacing: 0,
               ),
+              textAlign: TextAlign.left,
             ),
           ),
           Text(
